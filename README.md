@@ -1,6 +1,8 @@
 # Neon Dodger
 
-A fast-paced arcade dodging game built with Python and Pygame.
+Neon Dodger Game is a retro-futuristic arcade-style browser game that challenges your reflexes and focus. Set in a vibrant neon grid world, you control a glowing player character with the goal of dodging an endless stream of increasingly fast obstacles.
+
+As time progresses, the game speeds up — testing your ability to stay calm under pressure. Each dodge keeps you alive, but one hit and it’s game over. Perfect for quick play sessions or high-score chasing.
 
 ## Features
 - Smooth player movement with keyboard controls
